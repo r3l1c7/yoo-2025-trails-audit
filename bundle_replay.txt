@@ -1,0 +1,23 @@
+Clean archive extraction, Linux. Input payload checks: 318/318.
+bf2997b4a36135a7b0e153894495dd23bb41643b4c9a2ee7947595afb4fcf6d1  yoo_hcgo_evidence.zip
+
+Upstream posterior signature: (a, b, pi, V, order)
+human A columns 2500 max posterior mass difference 1.2386180969770066e-10
+orang A columns 2500 max posterior mass difference 1.1755219020415097e-10
+human X columns 2500 max posterior mass difference 1.2323653209023178e-10
+orang X columns 2236 max posterior mass difference 3.157651917717885e-11
+Enumerated 19,683 paths per matrix
+Verified 48 forward scores, max absolute error 1.0913936421275139e-11
+Matched all 3 profile sweeps to every decoded block on 47 chromosomes. All pooled base denominators reconciled.
+
+posterior_pooled.tsv: 24 rows reproduced
+profile_optima.tsv: 4 rows reproduced
+export_effect.tsv: 32 rows reproduced
+decoder_effect.tsv: 32 rows reproduced
+block_checks.tsv: 47 rows reproduced
+quartet_exact_paths.tsv: 6 rows reproduced
+forward_check.tsv: 48 rows reproduced
+posterior_by_chromosome.tsv: 282 rows reproduced
+profile_pooled.tsv: 48 rows reproduced
+profile_leave_one_autosome_out.tsv: 22 rows reproduced
+Undefined ratios with zero informative sites agree. Numeric table tolerances: relative and absolute 1e-10.
